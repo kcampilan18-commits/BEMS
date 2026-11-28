@@ -1,0 +1,22 @@
+# Local configuration and credentials
+database/connection.php
+database/config.php
+.env
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Windows files
+Thumbs.db
+Desktop.ini
+
+# IDE settings
+.vscode/
+.idea/
+
+# Database testing
+test_connection.php
